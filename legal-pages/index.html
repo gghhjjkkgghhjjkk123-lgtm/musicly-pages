@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Musicly — Cloud Music Player</title>
+  <style>
+    :root {
+      --bg: #050507;
+      --card: rgba(16, 16, 22, 0.92);
+      --border: rgba(255, 30, 66, 0.25);
+      --primary: #ff1e42;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, rgba(255, 30, 66, 0.16), transparent 42%), var(--bg);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 720px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 36px 28px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #1b070c, var(--primary));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.4rem;
+      box-shadow: 0 0 24px rgba(255, 30, 66, 0.45);
+    }
+    h1 { margin: 0; font-size: 1.8rem; }
+    p { line-height: 1.8; color: var(--muted); }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin: 22px 0;
+    }
+    .feat {
+      padding: 14px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.92rem;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+    a.btn {
+      text-decoration: none;
+      color: #fff;
+      background: rgba(255, 30, 66, 0.16);
+      border: 1px solid rgba(255, 30, 66, 0.42);
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    a.btn:hover { background: rgba(255, 30, 66, 0.28); }
+    .en {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      direction: ltr;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="brand">
+      <div class="logo">M</div>
+      <h1>Musicly</h1>
+    </div>
+    <p>مشغّل موسيقى سحابي يربط مكتبتك الموسيقية وقوائم التشغيل الخاصة بك بين الكمبيوتر (Windows) والهاتف (Android) على نفس الحساب، مع دعم التشغيل بدون إنترنت، وكلمات الأغاني المتزامنة، والتحكم عن بُعد.</p>
+    <div class="features">
+      <div class="feat">مزامنة سحابية لحظية بين أجهزتك</div>
+      <div class="feat">حفظ وتشغيل أوفلاين بدون إنترنت</div>
+      <div class="feat">كلمات أغاني آلية وصور ألبومات</div>
+      <div class="feat">تحكم بالتشغيل عن بُعد بالهاتف</div>
+    </div>
+    <div class="links">
+      <a class="btn" href="./privacy.html">سياسة الخصوصية (Privacy Policy)</a>
+      <a class="btn" href="./terms.html">شروط الاستخدام (Terms of Service)</a>
+    </div>
+    <section class="en">
+      <p><strong>Musicly</strong> is a cloud-synced personal music player for Windows and Android. Sign in with your Google account to securely sync your personal audio library, playlists, and playback across your devices.</p>
+    </section>
+  </main>
+</body>
+</html>
